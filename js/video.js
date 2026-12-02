@@ -11,7 +11,7 @@ window.addEventListener("load", function() {
 document.querySelector("#play").addEventListener("click", function() {
 	console.log("Play the video");
 	video.play();
-    document.querySelector("#volume").innerHTML = document.querySelector("#slider").value;
+    document.querySelector("#volume").innerHTML = document.querySelector("#slider").value + "%";
 });
 
 document.querySelector("#pause").addEventListener("click", function() {
